@@ -2,7 +2,7 @@
 Самые инетерсные новости только тут
 ## Как скачать проект 
 ``` 
-git clone 
+git clone https://github.com/Shalynishka218/praktica.git
 cd Praktika
 npm i 
 npm run dev
